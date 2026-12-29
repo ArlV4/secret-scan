@@ -17,3 +17,13 @@ A lightweight Rust CLI tool to scan repositories for accidentally exposed secret
 ### Run directly with Cargo
 ```bash
 cargo run
+```
+### Build release binary
+```
+cargo build --release
+```
+The compiled binary will be available at target/release/secret-scan.
+
+## Recommended Git Hygiene
+
+Always pair this tool with a proper .gitignore to exclude .env, build artifacts (/target), and local test credentials.
